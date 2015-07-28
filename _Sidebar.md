@@ -1,3 +1,3 @@
-* [Home](Home.md)
+* [Home](Home)
 * Folder1
-  * [F1](Folder1/f1.md)
+  * [F1](f1)
